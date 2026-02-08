@@ -3,7 +3,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-model = ChatOpenAI(model='gpt-4', temperature=1.5, max_completion_tokens=5)
+model = ChatOpenAI(model='gpt-4', temperature=1.5, max_completion_tokens=5) # for code generation temperature towards 0 else for creative tasks, descriptive task temperature towards 1.5
 
 result = model.invoke("Write a 5 line poem on cricket")
 
